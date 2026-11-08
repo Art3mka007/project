@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<pets>
+    <pet>
+        <type>Dog</type>
+        <pet_id>1</pet_id>
+        <name>Ральф</name>
+        <age>6</age>
+        <weight>42.5</weight>
+        <breed>Немецкая овчарка</breed>
+        <is_trained>True</is_trained>
+    </pet>
+    <pet>
+        <type>Cat</type>
+        <pet_id>2</pet_id>
+        <name>Кеша</name>
+        <age>2</age>
+        <weight>4</weight>
+        <is_indoor>True</is_indoor>
+        <color>Серый</color>
+    </pet>
+</pets>

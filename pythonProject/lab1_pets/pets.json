@@ -1,0 +1,20 @@
+[
+    {
+        "type": "Dog",
+        "pet_id": 1,
+        "name": "Ральф",
+        "age": 6,
+        "weight": 42.5,
+        "breed": "Немецкая овчарка",
+        "is_trained": true
+    },
+    {
+        "type": "Cat",
+        "pet_id": 2,
+        "name": "Кеша",
+        "age": 2,
+        "weight": 4,
+        "is_indoor": true,
+        "color": "Серый"
+    }
+]
