@@ -1,0 +1,74 @@
+<mxfile host="app.diagrams.net" modified="2026-11-27T00:30:00.000Z" agent="Antigravity" version="24.7.17" type="device">
+  <diagram id="page-main-window" name="1. Главное окно">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="760" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="mw_win" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#334155;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="30" y="20" width="1024" height="680" as="geometry"/>
+        </mxCell>
+        <mxCell id="mw_title" value="Планировщик дня — Вариант 15" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#94a3b8;fontStyle=1;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="30" y="20" width="1024" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="mw_menu" value="Файл   |   Правка   |   Вид (Размер окна / Фильтры)   |   Справка" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#cbd5e1;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="30" y="52" width="1024" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="mw_toolbar" value="◀  Дата: [2026-11-27]  [Перейти]  [Сегодня]  ▶   Категория: [Все v]   Статус: [Все v]   Поиск: [________]      [+ Добавить задачу]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#cbd5e1;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="30" y="80" width="1024" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="mw_table" value="Таблица задач (Treeview)&#xa;&#xa;Время       | Длит.    | Задача                                   | Категория | Приоритет | Статус&#xa;07:30-08:15 | 45 мин   | Утренняя пробежка и зарядка              | Здоровье  | Средний   | Выполнено&#xa;09:30-11:00 | 1 ч 30 м | Лекция по прикладному программированию   | Учёба     | Высокий   | В процессе&#xa;14:00-15:30 | 1 ч 30 м | Оформление отчёта по лабораторной № 3    | Учёба     | Высокий   | Запланировано&#xa;18:30-19:30 | 1 ч      | Покупка продуктов на неделю              | Личное    | Низкий    | Запланировано" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;verticalAlign=top;align=left;spacingLeft=10;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="45" y="138" width="710" height="515" as="geometry"/>
+        </mxCell>
+        <mxCell id="mw_summary" value="Сводка за день&#xa;Дата: 2026-11-27&#xa;Всего задач: 4 | Выполнено: 1 (25.0%)&#xa;Занято времени: 4 ч 45 мин&#xa;Конфликтов по времени нет" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;verticalAlign=top;align=left;spacingLeft=10;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="770" y="138" width="270" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="mw_actions" value="Действия с задачей&#xa;[ Редактировать ]&#xa;[ Выполнено / Вернуть ]&#xa;[ Удалить ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;verticalAlign=top;align=left;spacingLeft=10;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="770" y="275" width="270" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="mw_details" value="Подробности задачи&#xa;Название, дата, временной интервал,&#xa;категория, приоритет, статус, заметка..." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;verticalAlign=top;align=left;spacingLeft=10;spacingTop=8;" vertex="1" parent="1">
+          <mxGeometry x="770" y="412" width="270" height="241" as="geometry"/>
+        </mxCell>
+        <mxCell id="mw_status" value="Файл: sample_plan.json | Показано задач: 4 | Окно: 1024x680 px" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#94a3b8;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="30" y="670" width="1024" height="30" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page-task-dialog" name="2. Диалог задачи">
+    <mxGraphModel dx="800" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="640" pageHeight="520" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="td_win" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#334155;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="60" y="30" width="500" height="430" as="geometry"/>
+        </mxCell>
+        <mxCell id="td_title" value="Новая задача / Редактирование задачи" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#94a3b8;fontStyle=1;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="30" width="500" height="32" as="geometry"/>
+        </mxCell>
+        <mxCell id="td_body" value="Название задачи:*  [____________________________________]&#xa;&#xa;Дата (ГГГГ-ММ-ДД):* [2026-11-27]&#xa;&#xa;Время (ЧЧ:ММ):*     [09:00]  —  [10:00]&#xa;&#xa;Категория:          [Учёба        v]&#xa;&#xa;Приоритет:          [Средний      v]&#xa;&#xa;Статус:             [Запланировано v]&#xa;&#xa;Заметка:            [Многострочное текстовое поле...]" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=none;align=left;verticalAlign=top;spacingLeft=20;spacingTop=16;" vertex="1" parent="1">
+          <mxGeometry x="60" y="70" width="500" height="320" as="geometry"/>
+        </mxCell>
+        <mxCell id="td_save" value="Сохранить" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#3b82f6;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="405" width="95" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="td_cancel" value="Отмена" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#64748b;" vertex="1" parent="1">
+          <mxGeometry x="448" y="405" width="90" height="34" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="page-window-size" name="3. Меню и размер окна">
+    <mxGraphModel dx="900" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="860" pageHeight="500" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="ws_menu" value="Меню «Вид» -> «Размер окна»&#xa;• Компактный (800 x 600)&#xa;• Стандартный (1024 x 680)&#xa;• Широкий (1280 x 760)&#xa;• Развернуть на весь экран&#xa;• Настроить размер вручную..." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;align=left;verticalAlign=top;spacingLeft=12;spacingTop=10;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="280" height="190" as="geometry"/>
+        </mxCell>
+        <mxCell id="ws_dialog" value="Настройка размеров окна&#xa;&#xa;Допустимый размер: 760x520 .. 7680x4320&#xa;Ширина (px): [1024]&#xa;Высота (px): [680]&#xa;&#xa;Готовые пресеты:&#xa;[ Компактный (800 x 600) ]&#xa;[ Стандартный (1024 x 680) ]&#xa;[ Широкий (1280 x 760) ]&#xa;&#xa;          [ Применить ]   [ Отмена ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#334155;strokeWidth=2;align=left;verticalAlign=top;spacingLeft=16;spacingTop=12;" vertex="1" parent="1">
+          <mxGeometry x="380" y="40" width="380" height="290" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
