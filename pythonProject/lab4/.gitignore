@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments & secrets
+.venv/
+venv/
+env/
+.env
+
+# Runtime data & generated charts
+data/user_settings.json
+analysis/output/
+
+# IDE & testing
+.idea/
+.vscode/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+.pytest_cache/

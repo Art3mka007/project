@@ -1,0 +1,51 @@
+<mxfile host="app.diagrams.net" modified="2026-11-27T01:00:00.000Z" agent="Antigravity" version="24.7.17" type="device">
+  <diagram id="telegram-ui" name="1. Прототип интерфейса бота">
+    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="960" pageHeight="640" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="tg_phone" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#334155;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="30" width="380" height="570" as="geometry"/>
+        </mxCell>
+        <mxCell id="tg_header" value="Афиша мероприятий (бот) — online" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0284c7;strokeColor=#0369a1;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="30" width="380" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="tg_user_msg" value="/events" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#60a5fa;align=right;spacingRight=10;" vertex="1" parent="1">
+          <mxGeometry x="260" y="90" width="140" height="34" as="geometry"/>
+        </mxCell>
+        <mxCell id="tg_bot_msg" value="Афиша: Москва — Все категории&#xa;1. Мастер и Маргарита&#xa;   Категория: Театр | 29.11.2026 19:00&#xa;   Место: Театр на Таганке&#xa;   Билеты: от 1200 руб.&#xa;2. Солярис (ретроспектива)&#xa;   Категория: Кино | 28.11.2026 19:00" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cbd5e1;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="138" width="320" height="145" as="geometry"/>
+        </mxCell>
+        <mxCell id="tg_reply_kb" value="Reply-клавиатура:&#xa;[ Афиша по настройкам ]  [ Кино ]&#xa;[ Театр ]  [ Настройки ]  [ Помощь ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e2e8f0;strokeColor=#94a3b8;align=center;" vertex="1" parent="1">
+          <mxGeometry x="55" y="485" width="350" height="95" as="geometry"/>
+        </mxCell>
+        <mxCell id="tg_settings_card" value="Окно /settings (Inline-кнопки):&#xa;Город: [Москва] [СПб] [Казань] [Екб] [Нск]&#xa;Категория: [Все] [Кино] [Театр] [Концерты] [Выставки]&#xa;Лимит: [3] [5] [10]&#xa;[ Переключить: только бесплатные ]  [ Сбросить ]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#334155;strokeWidth=2;align=left;spacingLeft=14;" vertex="1" parent="1">
+          <mxGeometry x="470" y="90" width="440" height="190" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="uml-classes" name="2. Диаграмма классов UML">
+    <mxGraphModel dx="1000" dy="700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="980" pageHeight="620" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="uml_cfg" value="BotConfig&#xa;------------------&#xa;+ token: str&#xa;+ settings_path: Path&#xa;+ fallback_path: Path&#xa;------------------&#xa;+ from_env(): BotConfig" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#334155;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="240" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml_store" value="UserSettingsStore&#xa;------------------&#xa;- _path: Path&#xa;- _cache: dict[str, UserSettings]&#xa;------------------&#xa;+ get(user_id): UserSettings&#xa;+ update(user_id, **changes)&#xa;+ reset(user_id)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#334155;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="230" width="260" height="160" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml_api" value="AfishaApiClient&#xa;------------------&#xa;- _fallback_path: Path&#xa;- _session: requests.Session&#xa;------------------&#xa;+ get_events(city, category, limit): FetchResult&#xa;+ search_events(query, city, limit): FetchResult" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#334155;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="360" y="40" width="320" height="150" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml_handlers" value="AfishaBotHandlers&#xa;------------------&#xa;- _api: AfishaApiClient&#xa;- _store: UserSettingsStore&#xa;------------------&#xa;+ start_command()&#xa;+ events_command()&#xa;+ search_command()&#xa;+ settings_command()&#xa;+ callback_query_handler()&#xa;+ error_handler()" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="360" y="230" width="320" height="210" as="geometry"/>
+        </mxCell>
+        <mxCell id="uml_event" value="EventItem&#xa;------------------&#xa;+ event_id: int&#xa;+ title: str&#xa;+ category: str&#xa;+ city: str&#xa;+ price: str&#xa;+ is_free: bool" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#334155;align=left;spacingLeft=8;" vertex="1" parent="1">
+          <mxGeometry x="730" y="40" width="210" height="160" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

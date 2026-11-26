@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1001,
+    "city_code": "msk",
+    "category_code": "cinema",
+    "title": "Ретроспектива научной фантастики: Солярис",
+    "place": "Кинотеатр «Иллюзион» (Котельническая наб., 1/15)",
+    "price": "450 руб.",
+    "is_free": false,
+    "date_label": "28.11.2026 19:00",
+    "description": "Показ отреставрированной копии фильма Андрея Тарковского с обсуждением.",
+    "site_url": "https://kudago.com/msk/"
+  },
+  {
+    "id": 1002,
+    "city_code": "msk",
+    "category_code": "theater",
+    "title": "Мастер и Маргарита",
+    "place": "Театр на Таганке (ул. Земляной Вал, 76/21)",
+    "price": "от 1200 руб.",
+    "is_free": false,
+    "date_label": "29.11.2026 19:00",
+    "description": "Классическая постановка по роману Михаила Булгакова.",
+    "site_url": "https://kudago.com/msk/"
+  },
+  {
+    "id": 1003,
+    "city_code": "msk",
+    "category_code": "exhibition",
+    "title": "Открытая выставка цифрового искусства",
+    "place": "ЦСИ «Винзавод» (4-й Сыромятнический пер., 1/8)",
+    "price": "Бесплатно",
+    "is_free": true,
+    "date_label": "Ежедневно 12:00–20:00",
+    "description": "Интерактивные инсталляции современных медиахудожников.",
+    "site_url": "https://kudago.com/msk/"
+  },
+  {
+    "id": 1004,
+    "city_code": "msk",
+    "category_code": "concert",
+    "title": "Симфонический джаз при свечах",
+    "place": "Зал «Зарядье» (ул. Варварка, 6)",
+    "price": "от 1500 руб.",
+    "is_free": false,
+    "date_label": "30.11.2026 20:00",
+    "description": "Вечер джазовых стандартов в исполнении камерного оркестра.",
+    "site_url": "https://kudago.com/msk/"
+  },
+  {
+    "id": 1005,
+    "city_code": "spb",
+    "category_code": "cinema",
+    "title": "Ночь авторского кино на Неве",
+    "place": "Киноцентр «Родина» (Караванная ул., 12)",
+    "price": "600 руб.",
+    "is_free": false,
+    "date_label": "28.11.2026 22:30",
+    "description": "Три короткометражных и полнометражных фильма молодых режиссёров.",
+    "site_url": "https://kudago.com/spb/"
+  },
+  {
+    "id": 1006,
+    "city_code": "spb",
+    "category_code": "theater",
+    "title": "Евгений Онегин",
+    "place": "Александринский театр (пл. Островского, 6)",
+    "price": "от 900 руб.",
+    "is_free": false,
+    "date_label": "29.11.2026 19:00",
+    "description": "Современное сценическое прочтение романа в стихах А. С. Пушкина.",
+    "site_url": "https://kudago.com/spb/"
+  },
+  {
+    "id": 1007,
+    "city_code": "spb",
+    "category_code": "exhibition",
+    "title": "Архитектура авангарда XX века",
+    "place": "Эрарта (29-я линия В.О., 2)",
+    "price": "Бесплатно по регистрации",
+    "is_free": true,
+    "date_label": "Ежедневно 10:00–21:00",
+    "description": "Макеты и чертежи ключевых построек русского конструктивизма.",
+    "site_url": "https://kudago.com/spb/"
+  },
+  {
+    "id": 1008,
+    "city_code": "kzn",
+    "category_code": "theater",
+    "title": "Вишнёвый сад",
+    "place": "КАБДТ им. В. И. Качалова (ул. Баумана, 48)",
+    "price": "от 700 руб.",
+    "is_free": false,
+    "date_label": "29.11.2026 18:00",
+    "description": "Драматический спектакль по пьесе А. П. Чехова.",
+    "site_url": "https://kudago.com/kzn/"
+  },
+  {
+    "id": 1009,
+    "city_code": "ekb",
+    "category_code": "cinema",
+    "title": "Фестиваль документального кино Урала",
+    "place": "Ельцин-центр (ул. Бориса Ельцина, 3)",
+    "price": "Бесплатно",
+    "is_free": true,
+    "date_label": "28.11.2026 17:00",
+    "description": "Открытый показ и встреча с авторами документальных лент.",
+    "site_url": "https://kudago.com/ekb/"
+  },
+  {
+    "id": 1010,
+    "city_code": "nsk",
+    "category_code": "concert",
+    "title": "Вечер камерной неоклассики",
+    "place": "Новосибирская филармония (Красный просп., 18/1)",
+    "price": "от 800 руб.",
+    "is_free": false,
+    "date_label": "30.11.2026 19:00",
+    "description": "Произведения современных композиторов для фортепиано и струнных.",
+    "site_url": "https://kudago.com/nsk/"
+  }
+]
